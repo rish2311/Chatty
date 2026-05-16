@@ -1,0 +1,27 @@
+{
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"@types/node": "^25.8.0",
+		"@typescript-eslint/eslint-plugin": "^8.59.3",
+		"@typescript-eslint/parser": "^8.59.3",
+		"eslint": "^10.4.0",
+		"prettier": "^3.8.3",
+		"tsx": "^4.22.0",
+		"typescript": "^6.0.3"
+	},
+	"name": "chat_app",
+	"version": "1.0.0",
+	"description": "",
+	"private": true,
+	"scripts": {
+		"build": "pnpm -r --workspace-root=false run build",
+		"dev": "pnpm -r --workspace-root=false run dev",
+		"lint": "pnpm -r --workspace-root=false run lint",
+		"format": "pnpm -r --workspace-root=false run format",
+		"test": "pnpm -r --workspace-root=false run test"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "commonjs"
+}
